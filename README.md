@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/sameera7926/LeetCode-Java/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sameera7926/LeetCode-Java/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1920-build-array-from-permutation](https://github.com/sameera7926/LeetCode-Java/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/sameera7926/LeetCode-Java/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sameera7926/LeetCode-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0844-backspace-string-compare](https://github.com/sameera7926/LeetCode-Java/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/sameera7926/LeetCode-Java/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/sameera7926/LeetCode-Java/tree/master/1929-concatenation-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/sameera7926/LeetCode-Java/tree/master/3498-reverse-degree-of-a-string) |
 ## Math
 |  |
