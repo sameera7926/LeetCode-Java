@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/sameera7926/LeetCode-Java/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/sameera7926/LeetCode-Java/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/sameera7926/LeetCode-Java/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/sameera7926/LeetCode-Java/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/sameera7926/LeetCode-Java/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/sameera7926/LeetCode-Java/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sameera7926/LeetCode-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sameera7926/LeetCode-Java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/sameera7926/LeetCode-Java/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/sameera7926/LeetCode-Java/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/sameera7926/LeetCode-Java/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/sameera7926/LeetCode-Java/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sameera7926/LeetCode-Java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sameera7926/LeetCode-Java/tree/master/0142-linked-list-cycle-ii) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sameera7926/LeetCode-Java/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sameera7926/LeetCode-Java/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/sameera7926/LeetCode-Java/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/sameera7926/LeetCode-Java/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sameera7926/LeetCode-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/sameera7926/LeetCode-Java/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sameera7926/LeetCode-Java/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sameera7926/LeetCode-Java/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/sameera7926/LeetCode-Java/tree/master/0075-sort-colors) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -247,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/sameera7926/LeetCode-Java/tree/master/0215-kth-largest-element-in-an-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sameera7926/LeetCode-Java/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
